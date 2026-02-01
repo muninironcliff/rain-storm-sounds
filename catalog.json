@@ -1,0 +1,286 @@
+{
+  "version": "1.0.0",
+  "lastUpdated": "2025-01-31",
+  "sounds": [
+    {
+      "id": "rain_light_1",
+      "name": "Lluvia Ligera 1",
+      "category": "rain",
+      "filename": "rain/light-rain-1.wav",
+      "sizeBytes": 2646730,
+      "durationSeconds": 30,
+      "source": "mixkit",
+      "icon": "🌧️"
+    },
+    {
+      "id": "rain_light_2",
+      "name": "Lluvia Ligera 2",
+      "category": "rain",
+      "filename": "rain/light-rain-2.wav",
+      "sizeBytes": 6960060,
+      "durationSeconds": 79,
+      "source": "mixkit",
+      "icon": "🌧️"
+    },
+    {
+      "id": "rain_long",
+      "name": "Lluvia Prolongada",
+      "category": "rain",
+      "filename": "rain/rain-long.wav",
+      "sizeBytes": 10088346,
+      "durationSeconds": 114,
+      "source": "mixkit",
+      "icon": "🌧️"
+    },
+    {
+      "id": "rain_heavy_drops",
+      "name": "Gotas Intensas",
+      "category": "rain",
+      "filename": "rain/heavy-rain-drops.wav",
+      "sizeBytes": 2148306,
+      "durationSeconds": 24,
+      "source": "mixkit",
+      "icon": "💧"
+    },
+    {
+      "id": "rain_heavy_ambience",
+      "name": "Lluvia Fuerte Ambiente",
+      "category": "rain",
+      "filename": "rain/heavy-rain-ambience.wav",
+      "sizeBytes": 34394636,
+      "durationSeconds": 390,
+      "source": "mixkit",
+      "icon": "🌧️"
+    },
+    {
+      "id": "rain_car",
+      "name": "Lluvia en Auto",
+      "category": "rain",
+      "filename": "rain/rain-on-car.wav",
+      "sizeBytes": 6993076,
+      "durationSeconds": 79,
+      "source": "mixkit",
+      "icon": "🚗"
+    },
+    {
+      "id": "rain_roof",
+      "name": "Lluvia en Techo",
+      "category": "rain",
+      "filename": "rain/rain-on-roof.wav",
+      "sizeBytes": 29916806,
+      "durationSeconds": 339,
+      "source": "mixkit",
+      "icon": "🏠"
+    },
+    {
+      "id": "rain_splashing",
+      "name": "Lluvia Salpicando",
+      "category": "rain",
+      "filename": "rain/rain-splashing.wav",
+      "sizeBytes": 3364202,
+      "durationSeconds": 38,
+      "source": "mixkit",
+      "icon": "💦"
+    },
+    {
+      "id": "rain_umbrella",
+      "name": "Lluvia en Paraguas",
+      "category": "rain",
+      "filename": "rain/rain-on-umbrella.wav",
+      "sizeBytes": 3961136,
+      "durationSeconds": 45,
+      "source": "mixkit",
+      "icon": "☂️"
+    },
+    {
+      "id": "rain_hard_surface",
+      "name": "Lluvia en Superficie Dura",
+      "category": "rain",
+      "filename": "rain/rain-hard-surface.wav",
+      "sizeBytes": 6845826,
+      "durationSeconds": 78,
+      "source": "freesound",
+      "icon": "🌧️"
+    },
+    {
+      "id": "rain_qk",
+      "name": "Lluvia Suave",
+      "category": "rain",
+      "filename": "rain/rain-qk.wav",
+      "sizeBytes": 4545262,
+      "durationSeconds": 52,
+      "source": "freesound",
+      "icon": "🌧️"
+    },
+    {
+      "id": "rain_calming",
+      "name": "Lluvia Relajante",
+      "category": "rain",
+      "filename": "rain/calming-rain.mp3",
+      "sizeBytes": 3477420,
+      "durationSeconds": 145,
+      "source": "pixabay",
+      "icon": "😌"
+    },
+    {
+      "id": "rain_gentle",
+      "name": "Lluvia Gentil",
+      "category": "rain",
+      "filename": "rain/gentle-rain.mp3",
+      "sizeBytes": 2880768,
+      "durationSeconds": 120,
+      "source": "pixabay",
+      "icon": "🌧️"
+    },
+    {
+      "id": "rain_sound",
+      "name": "Sonido de Lluvia",
+      "category": "rain",
+      "filename": "rain/rain-sound.mp3",
+      "sizeBytes": 2915683,
+      "durationSeconds": 121,
+      "source": "pixabay",
+      "icon": "🌧️"
+    },
+    {
+      "id": "storm_thunder_rumble",
+      "name": "Trueno Retumbante",
+      "category": "storm",
+      "filename": "storm/thunder-rumble.wav",
+      "sizeBytes": 3058894,
+      "durationSeconds": 35,
+      "source": "mixkit",
+      "icon": "⚡"
+    },
+    {
+      "id": "storm_thunderstorm_rain",
+      "name": "Tormenta con Lluvia",
+      "category": "storm",
+      "filename": "storm/thunderstorm-rain.wav",
+      "sizeBytes": 15234556,
+      "durationSeconds": 173,
+      "source": "mixkit",
+      "icon": "⛈️"
+    },
+    {
+      "id": "storm_rain_thunder_bg",
+      "name": "Lluvia y Truenos de Fondo",
+      "category": "storm",
+      "filename": "storm/rain-thunder-bg.wav",
+      "sizeBytes": 8542188,
+      "durationSeconds": 97,
+      "source": "mixkit",
+      "icon": "🌩️"
+    },
+    {
+      "id": "storm_lightning",
+      "name": "Relámpago y Trueno",
+      "category": "storm",
+      "filename": "storm/lightning-strike.wav",
+      "sizeBytes": 5892614,
+      "durationSeconds": 67,
+      "source": "mixkit",
+      "icon": "⚡"
+    },
+    {
+      "id": "storm_rainforest_thunder",
+      "name": "Selva con Truenos Lejanos",
+      "category": "storm",
+      "filename": "storm/rainforest-thunder.wav",
+      "sizeBytes": 31752498,
+      "durationSeconds": 360,
+      "source": "mixkit",
+      "icon": "🌴"
+    },
+    {
+      "id": "nature_forest_birds",
+      "name": "Pájaros del Bosque",
+      "category": "nature",
+      "filename": "nature/forest-birds.wav",
+      "sizeBytes": 10584306,
+      "durationSeconds": 120,
+      "source": "mixkit",
+      "icon": "🐦"
+    },
+    {
+      "id": "nature_birds_ambience",
+      "name": "Ambiente de Aves",
+      "category": "nature",
+      "filename": "nature/birds-ambience.wav",
+      "sizeBytes": 14763498,
+      "durationSeconds": 167,
+      "source": "mixkit",
+      "icon": "🐦"
+    },
+    {
+      "id": "nature_forest_ambience",
+      "name": "Ambiente de Bosque",
+      "category": "nature",
+      "filename": "nature/forest-ambience.wav",
+      "sizeBytes": 17652130,
+      "durationSeconds": 200,
+      "source": "mixkit",
+      "icon": "🌲"
+    },
+    {
+      "id": "nature_jungle_rain_birds",
+      "name": "Selva con Lluvia y Aves",
+      "category": "nature",
+      "filename": "nature/jungle-rain-birds.wav",
+      "sizeBytes": 6874578,
+      "durationSeconds": 78,
+      "source": "mixkit",
+      "icon": "🦜"
+    },
+    {
+      "id": "nature_crickets_wild",
+      "name": "Grillos Salvajes",
+      "category": "nature",
+      "filename": "nature/crickets-wild.wav",
+      "sizeBytes": 23456000,
+      "durationSeconds": 266,
+      "source": "mixkit",
+      "icon": "🦗"
+    },
+    {
+      "id": "nature_crickets_swamp",
+      "name": "Grillos del Pantano",
+      "category": "nature",
+      "filename": "nature/crickets-swamp.wav",
+      "sizeBytes": 8765432,
+      "durationSeconds": 99,
+      "source": "mixkit",
+      "icon": "🦗"
+    },
+    {
+      "id": "nature_crickets_summer",
+      "name": "Grillos de Verano",
+      "category": "nature",
+      "filename": "nature/crickets-summer.wav",
+      "sizeBytes": 5432100,
+      "durationSeconds": 62,
+      "source": "mixkit",
+      "icon": "🦗"
+    },
+    {
+      "id": "nature_campfire",
+      "name": "Fogata y Viento",
+      "category": "nature",
+      "filename": "nature/campfire-wind.wav",
+      "sizeBytes": 12345678,
+      "durationSeconds": 140,
+      "source": "mixkit",
+      "icon": "🔥"
+    },
+    {
+      "id": "ambient_urban",
+      "name": "Ciudad y Tráfico",
+      "category": "ambient",
+      "filename": "ambient/urban-traffic.wav",
+      "sizeBytes": 19876543,
+      "durationSeconds": 225,
+      "source": "mixkit",
+      "icon": "🏙️"
+    }
+  ]
+}
